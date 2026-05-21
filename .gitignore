@@ -1,0 +1,20 @@
+# Rác của hệ thống Mac
+.DS_Store
+
+# Rác của Python (không cần lưu lên mây)
+__pycache__/
+*.pyc
+
+# Môi trường ảo (nặng và không cần thiết đưa lên GitHub)
+venv/
+env/
+
+# File dữ liệu cá nhân/bí mật (nếu Henry có file chứa pass/token)
+*.json
+!token_Miretail_config.json # Nếu file này quan trọng thì để lại, còn không thì xóa dòng này đi
+
+# Folder logs
+logs/
+
+# Folder File 
+Excel File/
